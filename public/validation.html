@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Validation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        input:valid {
+            border-color: green;
+        }
+
+        input:invalid {
+            border-color: red;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <h2>Signup Form</h2>
+
+    <!-- Name -->
+    <input type="text" name="name" placeholder="Full Name" required>
+
+    <!-- Email -->
+    <input type="email" name="email" placeholder="Email Address" required>
+
+    <!-- Password -->
+    <input type="password" name="password" placeholder="Password (min 6 chars)" required minlength="6">
+
+    <!-- Phone number -->
+    <input type="tel" name="phone" placeholder="Phone Number"
+           pattern="[0-9]{10}" maxlength="10" required>
+
+    <!-- Submit -->
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
